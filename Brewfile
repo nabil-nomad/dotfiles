@@ -42,7 +42,6 @@ brew "uv"
 # Apps
 cask "alfred"
 cask "bruno"
-cask "chatgpt"
 cask "claude-code"
 cask "codex"
 cask "discord"
