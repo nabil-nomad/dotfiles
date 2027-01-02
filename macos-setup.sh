@@ -35,6 +35,11 @@ else
 fi
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
+# Third-party taps in the Brewfile must be trusted, or brew bundle refuses to load them
+log "Trusting third-party taps"
+brew trust oven-sh/bun
+brew trust stablyai/orca
+
 log "Installing Brewfile packages"
 brew bundle --file="$DOTFILES_DIR/Brewfile"
 
